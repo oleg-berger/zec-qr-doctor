@@ -1,1 +1,0 @@
-globalThis.qrDoctorAuthConfig = {"url":"https://youfnsgozybvzvemhfrx.supabase.co","demoEmail":"demo@qr-doctor.example","key":"sb_publishable_2974lQUIuBKvvTojChXp-w_JCHjWIeg"};
